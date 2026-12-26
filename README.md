@@ -51,13 +51,3 @@ export LLM_MODEL="gpt-4o-mini"
 }
 ```
 ```
-
-**C. Add `.gitignore`:**
-```text
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-.env
-*.db
-```

@@ -2,7 +2,7 @@
 
 A lightweight FastAPI microservice that accepts PDFs, extracts structured JSON metadata (emails, dates, currency amounts, preview, plus optional LLM-extracted summary/entities), indexes chunks in SQLite, and answers questions with `[Page X]` citations.
 
-**Demo Video (60s):** [Watch on Loom](YOUR_LOOM_LINK_HERE)
+**Demo Video (60s):** [Watch on Loom](https://example.com)
 
 ## Features
 - **Zero-key local mode:** Runs out of the box using pure-Python extractive extraction and cosine-similarity chunk retrieval (no paid API keys or heavy ML installs required).
